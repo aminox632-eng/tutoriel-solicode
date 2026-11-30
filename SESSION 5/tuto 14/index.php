@@ -1,9 +1,9 @@
 <?php
 
-require_once 'fonction.php';
+require_once 'fonctions.php';
 
 $articles = get_derniers_articles();
 
 foreach ($articles as $article) {
-    echo $article['titre'] . '<br>';
+    echo "<h2>" . $article['titre'] . "</h2>";
 }
