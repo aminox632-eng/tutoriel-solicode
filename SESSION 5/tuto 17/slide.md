@@ -1,9 +1,9 @@
 # Veille technologique : Bases de données et MySQL
 
-- **Auteur :** [Votre Prénom et Nom]
+- **Auteur :** [Zoubair Lakhbal]
 - **Session de réalisation :** S5
 - **Session préparée :** S6 — Persistance des données et MySQL
-- **Lien public de la slide :** [Votre lien Google Slides]
+- **Lien public de la slide :** [[Votre lien Google Slides](https://docs.google.com/presentation/d/1M4HhTkmJVTzUh_r3oLOH9Q5b4_peXS9FnvSjN9xw6hc/edit?slide=id.h450bc966a351aaee_1_0#slide=id.h450bc966a351aaee_1_0)]
 
 ## Synthèse de ma veille technologique
 
